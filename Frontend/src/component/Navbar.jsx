@@ -14,7 +14,7 @@ import { Link } from 'react-router-dom'
                <Link to="about">About</Link>
             </li>
              <li className="list">
-               <Link to="service">Service</Link>
+               <Link to="services">Service</Link>
             </li>
              <li className="list">
                <Link to="contact">Contact</Link>
@@ -35,8 +35,15 @@ import { Link } from 'react-router-dom'
                <Link to="reducer">Reducer</Link>
             </li>
              <li className="list">
+               <Link to="course">Course</Link>
+            </li>
+             <li className="list">
+               <Link to="student">Student</Link>
+            </li>
+             <li className="list">
                <Link to="login">Login</Link>
             </li>
+
             
         </ul>
        </div>
