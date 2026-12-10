@@ -10,7 +10,7 @@ const SocketEg = () => {
     const [socket,setSocket] = useState(null);
    
     useEffect(()=>{
-        const newsocket=io('http://localhost:3000',{
+        const newsocket=io('https://mernstack-801b.onrender.com',{
             withCredentials: true
         });
         setSocket(newsocket);
