@@ -9,9 +9,10 @@ const connectDB = require('./config/db');
 
 const io = new Server(server,{
     cors:{
-        origin:'http://mernstack-self-one.vercel.app/',
+        origin: true,
         methods :['GET','POST'],
-        credentials:true
+        credentials:true,
+        allowedHeaders:["Content-Type","Authorization"]
 
     }
 })
